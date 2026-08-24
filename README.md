@@ -1,6 +1,6 @@
 # U.S. State-Level Disability Employment Dataset
 
-This repository contains state-level statistics on population estimates, labor force participation, and employment rates for working-age individuals with disabilities across the United States.
+This repository contains state-level statistics on population estimates, labor force participation, and employment rates for working-age individuals with disabilities across the United States. It also contains an associated README.md describing the data.
 
 ## Repository Structure
 
